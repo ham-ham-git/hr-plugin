@@ -1,0 +1,15 @@
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.zip
+*.json
+!.claude-plugin/*.json
+output/
+outputs/
+internal/
+dashboard.html
+dashboard_share.html
+__pycache__/
+*.pyc
+.env*

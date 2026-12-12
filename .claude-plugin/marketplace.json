@@ -1,0 +1,14 @@
+{
+  "name": "hr-team",
+  "owner": {
+    "name": "hr-team"
+  },
+  "plugins": [
+    {
+      "name": "hr-plugin",
+      "source": "./",
+      "description": "HR 퇴직 위험 분석과 대시보드 생성"
+    }
+  ],
+  "description": "HR 분석 및 대시보드 스킬 목록"
+}
